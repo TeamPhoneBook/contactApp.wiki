@@ -23,3 +23,16 @@ Shane
 
 Model Class - (@Entity, @Table, @Column, attributes)
 Shane & Sudha
+
+# Workload Designation:
+
+* Service Class: Chelsea
+
+* RestController: Raymond
+
+* Repository: Shane
+
+* Model: Shane & Sudha
+
+
+
