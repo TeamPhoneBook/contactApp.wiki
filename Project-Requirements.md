@@ -12,11 +12,14 @@ DevOps: Chelsea
 
 @Service
 business logic
+Chelsea
 
 @RestController
-
+Raymond
 
 @Repository - interface that extends from JPA
 5 seconds
+Shane
 
 Model Class - (@Entity, @Table, @Column, attributes)
+Shane & Sudha
