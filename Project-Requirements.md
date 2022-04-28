@@ -1,11 +1,14 @@
 Welcome to the contactApp wiki!
 
-Team Roles:
+# Team Roles:
+
 Team Lead: Sudha
 Architect: Raymond
 Quality Assurance: Shane
 Business Analyst: Shane
 DevOps: Chelsea
+
+# Project Architecture: 
 
 @Service
 business logic
