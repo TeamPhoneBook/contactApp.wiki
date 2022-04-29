@@ -5,7 +5,7 @@ Welcome to the contactApp wiki!
 Team Lead: Sudha
 Architect: Raymond
 Quality Assurance: Shane
-Business Analyst: Shane
+Business Analyst: Nicolette
 DevOps: Chelsea
 
 # Project Architecture: 
